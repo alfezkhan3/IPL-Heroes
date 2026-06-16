@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.node/
+package-lock.json
+
+# Build output
+dist/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-workspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Diagnostic files
+terminal-diagnostics.txt
+choco-check.txt
+cmd-out.txt
+install-node.ps1
+winget-check.txt
+winget-node-search.txt
+winget-ver.txt
