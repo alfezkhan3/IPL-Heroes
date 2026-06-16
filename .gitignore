@@ -31,6 +31,8 @@ Thumbs.db
 # Logs
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # Diagnostic files
 terminal-diagnostics.txt
@@ -40,3 +42,17 @@ install-node.ps1
 winget-check.txt
 winget-node-search.txt
 winget-ver.txt
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Compiled addons
+build/Release
+
+# Vite cache
+.vite/
+vite.config.js.timestamp-*
+
